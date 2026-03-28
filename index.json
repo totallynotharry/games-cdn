@@ -1,0 +1,182 @@
+[
+  {
+    "name": "Drive Mad",
+    "image": "/games/thumbs/drive-mad.jpg",
+    "url": "/games/files/drive-mad/index.html",
+    "new": false
+  },
+  {
+    "name": "GeoGuessr",
+    "image": "/games/thumbs/geog.jpg",
+    "url": "https://www.worldguessr.com/",
+    "new": false
+  },
+  {
+    "name": "GTA Vice City",
+    "image": "/games/thumbs/vicecity.jpg",
+    "url": "/games/files/vicecity/index.html",
+    "new": false
+  },
+  {
+    "name": "Idle Breakout",
+    "image": "/games/thumbs/idle-breakout.jpg",
+    "url": "/games/files/idle-breakout/index.html",
+    "new": false
+  },
+  {
+    "name": "Level Devil",
+    "image": "/games/thumbs/level-devil.jpg",
+    "url": "/games/files/level-devil/index.html",
+    "new": false
+  },
+  {
+    "name": "Retro Bowl",
+    "image": "/games/thumbs/retrobowl.jpg",
+    "url": "/games/files/retrobowl/index.html",
+    "new": false
+  },
+  {
+    "name": "Retro Bowl College",
+    "image": "/games/thumbs/retrobowlcollege.jpg",
+    "url": "/games/files/retrobowlcollege/index.html",
+    "new": false
+  },
+  {
+    "name": "Slope",
+    "image": "/games/thumbs/slope.jpg",
+    "url": "/games/files/slope/index.html",
+    "new": false
+  },
+  {
+    "name": "Tanuki Sunset",
+    "image": "/games/thumbs/tanuki-sunset.jpg",
+    "url": "/games/files/tanuki-sunset/index.html",
+    "new": false
+  },
+  {
+    "name": "Space Wave",
+    "image": "/games/thumbs/space-wave.jpg",
+    "url": "/games/files/space-wave/index.html",
+    "new": false
+  },
+  {
+    "name": "Tunnel Rush",
+    "image": "/games/thumbs/tunnel-rush.jpg",
+    "url": "/games/files/tunnel-rush/index.html",
+    "new": false
+  },
+  {
+    "name": "Monkey Mart",
+    "image": "/games/thumbs/monkey-mart.jpg",
+    "url": "/games/files/monkey-mart/index.html",
+    "new": false
+  },
+  {
+    "name": "Snow Rider 3D",
+    "image": "/games/thumbs/snow-rider.jpg",
+    "url": "/games/files/snow-rider/index.html",
+    "new": false
+  },
+  {
+    "name": "TAG",
+    "image": "/games/thumbs/tag.jpg",
+    "url": "/games/files/tag/index.html",
+    "new": false
+  },
+  {
+    "name": "Polytrack",
+    "image": "/games/thumbs/polytrack.jpg",
+    "url": "/games/files/polytrack/index.html",
+    "new": false
+  },
+  {
+    "name": "Eggy Car",
+    "image": "/games/thumbs/eggy-car.jpg",
+    "url": "/games/files/eggy-car/index.html",
+    "new": false
+  },
+  {
+    "name": "Geometry Dash",
+    "image": "/games/thumbs/geometry-dash.jpg",
+    "url": "/games/files/geometrydash/index.html",
+    "new": false
+  },
+  {
+    "name": "Cluster Rush",
+    "image": "/games/thumbs/cluster-rush.jpg",
+    "url": "/games/files/cluster-rush/index.html",
+    "new": false
+  },
+  {
+    "name": "Stacktris",
+    "image": "/games/thumbs/stacktris.jpg",
+    "url": "/games/files/stacktris/index.html",
+    "new": false
+  },
+  {
+    "name": "Drift Boss",
+    "image": "/games/thumbs/drift-boss.jpg",
+    "url": "/games/files/drift-boss/index.html",
+    "new": false
+  },
+  {
+    "name": "Iron Lung",
+    "image": "/games/thumbs/iron-lung.jpg",
+    "url": "/games/files/non-folder/iron-lung.html",
+    "new": false
+  },
+  {
+    "name": "Tomb of the Mask",
+    "image": "/games/thumbs/totm.jpg",
+    "url": "/games/files/non-folder/tomb_of_the_mask.html",
+    "new": false
+  },
+  {
+    "name": "Gun Spin",
+    "image": "/games/thumbs/gunspin.jpg",
+    "url": "/games/files/non-folder/gun_spin.html",
+    "new": false
+  },
+  {
+    "name": "Crazy Cattle 3D",
+    "image": "/games/thumbs/cc3d.png",
+    "url": "/games/files/non-folder/crazy_cattle_3d.html",
+    "new": false
+  },
+  {
+    "name": "Bitlife",
+    "image": "/games/thumbs/bitlife.jpg",
+    "url": "/games/files/non-folder/bitlife.html",
+    "new": false
+  },
+  {
+    "name": "Hollow Knight",
+    "image": "/games/thumbs/hollowknight.jpg",
+    "url": "/games/files/non-folder/hollow-knight.html",
+    "new": false
+  },
+  {
+    "name": "Friday Night Funkin'",
+    "image": "/games/thumbs/fnf.png",
+    "url": "/games/files/non-folder/fnf.html",
+    "new": false
+  },
+  {
+    "name": "Balatro",
+    "image": "/games/thumbs/balatro.jpg",
+    "url": "/games/files/non-folder/balatro.html",
+    "new": false
+  },
+  {
+    "name": "Gladihoppers",
+    "image": "/games/thumbs/gladihoppers.jpg",
+    "url": "/games/files/non-folder/gladdihoppers.html",
+    "new": false
+  },
+  {
+    "name": "ULTRAKILL",
+    "image": "/games/thumbs/ultrakill.jpg",
+    "url": "/games/files/ultrakill/index.html",
+    "new": false
+  }
+]
